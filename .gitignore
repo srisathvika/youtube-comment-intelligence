@@ -1,0 +1,76 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+langgraph_env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Mac system files
+.DS_Store
+
+# Logs
+*.log
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Generated datasets and processed data
+data/raw/
+data/processed/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+
+3285088-Sri Sathvika Mudari.pdf
+
+
+# Mac files
+.DS_Store
+
+# Personal documents
+*.pdf
+
+# Python environments
+langgraph_env/
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated project outputs
+outputs/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter temporary files
+.ipynb_checkpoints/
